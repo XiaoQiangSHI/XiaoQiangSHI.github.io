@@ -109,10 +109,8 @@ a:focus {
 }
 
 .bio-photo img {
-  width: 168px;
-  height: 206px;
-  object-fit: cover;
-  object-position: center 18%;
+  width: 146px;
+  height: auto;
   border-radius: 6px;
   border: 1px solid #e5e7eb;
   display: block;
@@ -316,8 +314,8 @@ footer {
     gap: 20px;
   }
   .bio-photo img {
-    width: 132px;
-    height: 162px;
+    width: 124px;
+    height: auto;
   }
   .paper-row {
     grid-template-columns: 1fr;
