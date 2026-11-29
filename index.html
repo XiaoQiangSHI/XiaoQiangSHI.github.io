@@ -1,515 +1,277 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Xiaoqiang Shi (施晓强) — Ph.D. Candidate at University of Chinese Academy of Sciences (UCAS). Researching 3D AIGC Foundation Models, Explicit 3D Mesh Generation (TopoMesh), Animatable 3D Gaussian Avatars (HiFiAvatar, CANVAS, 3DGA), and Spatial Intelligence." />
-  <title>施晓强 · Xiaoqiang Shi | 3D AIGC · 三维视觉 · 空间智能</title>
+  <meta name="description" content="Xiaoqiang Shi (施晓强) — Ph.D. Candidate at University of Chinese Academy of Sciences (UCAS). Research in 3D AIGC, Explicit 3D Mesh Generation, and Animatable 3D Avatars." />
+  <title>Xiaoqiang Shi (施晓强)</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true"></div>
-  <div class="ambient-grid" aria-hidden="true"></div>
-
-  <!-- Sticky Navigation -->
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand" href="#top">
-        <span class="brand-badge">SXQ</span>
-        <span data-zh="施晓强 · Xiaoqiang Shi" data-en="Xiaoqiang Shi · 施晓强">施晓强 · Xiaoqiang Shi</span>
-      </a>
-      <nav class="nav-links" aria-label="Main Navigation">
-        <a href="#featured" data-zh="代表工作" data-en="Featured Work">代表工作</a>
-        <a href="#publications" data-zh="学术论文" data-en="Publications">学术论文</a>
-        <a href="#opensource" data-zh="研究路线图" data-en="Roadmaps">研究路线图</a>
-        <a href="#experience" data-zh="经历与荣誉" data-en="Experience &amp; Honors">经历与荣誉</a>
-        <a href="./assets/pdf/Xiaoqiang_Shi_CV_2027.pdf" target="_blank" rel="noopener" data-zh="简历 PDF ↗" data-en="CV PDF ↗">简历 PDF ↗</a>
-      </nav>
-      <div class="nav-controls">
-        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch Language">EN / 中文</button>
-        <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Switch Theme">☀️ Light</button>
-      </div>
+  <div class="page">
+    <div class="top-util">
+      <span>Language: <button id="lang-toggle" class="lang-btn" type="button">中文</button></span>
     </div>
-  </header>
 
-  <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
+    <!-- Bio Header -->
+    <header class="bio-header">
+      <div class="bio-text">
+        <h1 class="name-title">Xiaoqiang Shi <span class="name-cn">施晓强</span></h1>
+        <p
+          data-en="I am a final-year Ph.D. candidate in Computer Application Technology at the <strong>University of Chinese Academy of Sciences (UCAS)</strong> (expected June 2027), and currently a Research Intern at <strong>Yize Zhiqing</strong>. Prior to UCAS, I received my B.Eng. degree in Mechanical Design, Manufacturing and Automation from the University of Science and Technology Liaoning in 2021."
+          data-zh="我是<strong>中国科学院大学</strong>计算机应用技术专业应届博士研究生（硕博连读，预计 2027 年 6 月毕业），目前在<strong>北京易择智擎科技有限公司</strong>担任三维生成算法实习生。本科毕业于辽宁科技大学机械设计制造及其自动化专业（2021 年）。"
+        >
+          I am a final-year Ph.D. candidate in Computer Application Technology at the <strong>University of Chinese Academy of Sciences (UCAS)</strong> (expected June 2027), and currently a Research Intern at <strong>Yize Zhiqing</strong>. Prior to UCAS, I received my B.Eng. degree in Mechanical Design, Manufacturing and Automation from the University of Science and Technology Liaoning in 2021.
+        </p>
+        <p
+          data-en="My research interests lie in <strong>3D AIGC</strong> (explicit 3D mesh &amp; topology generation), <strong>3D Reconstruction &amp; Animatable Avatars</strong> (3D Gaussian Splatting), and <strong>Spatial Intelligence / World Models</strong>."
+          data-zh="我的研究方向聚焦于 <strong>3D AIGC（显式三维网格与拓扑生成）</strong>、<strong>可驱动三维重建与数字人（3D Gaussian Splatting）</strong> 以及<strong>世界模型与具身空间智能</strong>。"
+        >
+          My research interests lie in <strong>3D AIGC</strong> (explicit 3D mesh &amp; topology generation), <strong>3D Reconstruction &amp; Animatable Avatars</strong> (3D Gaussian Splatting), and <strong>Spatial Intelligence / World Models</strong>.
+        </p>
+        <div class="bio-links">
+          <a href="mailto:shixiaoqiang21@mails.ucas.ac.cn">Email</a> &nbsp;/&nbsp;
+          <a href="./assets/pdf/Xiaoqiang_Shi_CV_2027.pdf" target="_blank" rel="noopener" data-en="CV (PDF)" data-zh="个人简历 (PDF)">CV (PDF)</a> &nbsp;/&nbsp;
+          <a href="https://scholar.google.com/citations?user=AGBRkgcAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Google Scholar</a> &nbsp;/&nbsp;
+          <a href="https://github.com/XiaoQiangSHI" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp;
+          <a href="https://xiaoqiangshi.github.io/research-roadmaps/" target="_blank" rel="noopener">Research Roadmaps</a>
+        </div>
+      </div>
+
+      <div class="bio-photo">
+        <img src="./assets/img/avatar.jpg" alt="Xiaoqiang Shi" />
+      </div>
+    </header>
+
+    <!-- News -->
+    <section>
+      <h2 data-en="News" data-zh="最新动态">News</h2>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">2026.08</span>
+          <span
+            data-en="Joined <strong>Yize Zhiqing</strong> as a Research Intern working on large-scale explicit 3D mesh generation (<strong>TopoMesh</strong>)."
+            data-zh="加入<strong>北京易择智擎科技有限公司</strong>实习，开展大规模显式 3D Mesh 几何与拓扑联合生成研究（<strong>TopoMesh</strong>）。"
+          >Joined <strong>Yize Zhiqing</strong> as a Research Intern working on large-scale explicit 3D mesh generation (<strong>TopoMesh</strong>).</span>
+        </li>
+        <li>
+          <span class="news-date">2026.07</span>
+          <span
+            data-en="<strong>HiFiAvatar</strong> is accepted to <strong>ACM Multimedia (ACM MM) 2026</strong>."
+            data-zh="一作论文 <strong>HiFiAvatar</strong> 被 CCF-A 类会议 <strong>ACM Multimedia 2026</strong> 录用。"
+          ><strong>HiFiAvatar</strong> is accepted to <strong>ACM Multimedia (ACM MM) 2026</strong>.</span>
+        </li>
+        <li>
+          <span class="news-date">2026.06</span>
+          <span
+            data-en="Released <a href='https://xiaoqiangshi.github.io/research-roadmaps/' target='_blank' rel='noopener'>Open Research Roadmaps</a>, tracking problem-solution evolution in 3D AIGC and Embodied AI."
+            data-zh="开源交互式学术演进图谱 <a href='https://xiaoqiangshi.github.io/research-roadmaps/' target='_blank' rel='noopener'>Open Research Roadmaps</a>，梳理 3D AIGC 与具身智能技术脉络。"
+          >Released <a href="https://xiaoqiangshi.github.io/research-roadmaps/" target="_blank" rel="noopener">Open Research Roadmaps</a>, tracking problem-solution evolution in 3D AIGC and Embodied AI.</span>
+        </li>
+        <li>
+          <span class="news-date">2026.01</span>
+          <span
+            data-en="<strong>3DGA</strong> is accepted to <strong>Pattern Recognition</strong>."
+            data-zh="单目视频人体三维高斯驱动工作 <strong>3DGA</strong> 发表于 <strong>Pattern Recognition</strong>（中科院 SCI 一区 Top）。"
+          ><strong>3DGA</strong> is accepted to <strong>Pattern Recognition</strong>.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Research & Publications -->
+    <section>
+      <h2 data-en="Research &amp; Selected Publications" data-zh="代表性研究与学术论文">Research &amp; Selected Publications</h2>
+      <div class="paper-list">
+
+        <!-- 1. TopoMesh -->
+        <article class="paper-row">
+          <div class="paper-thumb">
+            <img src="./assets/img/topomesh-teaser.svg" alt="TopoMesh overview" />
+          </div>
           <div>
-            <div class="identity-row">
-              <img class="avatar" src="./assets/img/avatar.jpg" alt="Xiaoqiang Shi portrait" />
-              <div>
-                <div class="eyebrow-pill">
-                  <span class="status-dot"></span>
-                  <span data-zh="中国科学院大学 · 2027 届博士应届生" data-en="Ph.D. Candidate @ UCAS · Class of 2027">中国科学院大学 · 2027 届博士应届生</span>
-                </div>
-              </div>
-            </div>
+            <h3 class="paper-title">TopoMesh: Joint Geometry, Multi-Scale Topology, and Equivariant Oriented Face Generation for High-Resolution 3D Meshes</h3>
+            <p class="paper-authors"><strong>Xiaoqiang Shi</strong></p>
+            <p class="paper-venue"><em data-en="Ongoing Research Project (Internship at Yize Zhiqing), 2026" data-zh="在研课题（易择智擎实习项目），2026">Ongoing Research Project (Internship at Yize Zhiqing), 2026</em></p>
+            <p class="paper-desc"
+              data-en="A three-stage explicit mesh generation framework (~713M conv-free dual-graph sparse MeshVAE + R32 structure flow + 1.30B DINOv3-conditioned Latent Flow) over 843K &lt;50k-vertex meshes, featuring scheduled negative occupancy rollout, a shared [16, 64, 256, 1024] NeighborTree, and an S₃-invariant / odd-equivariant TriangleFaceHead."
+              data-zh="面向 10k–50k 顶点高精度网格的三阶段显式生成框架（~713M 无卷积对偶图稀疏 MeshVAE + R32 结构流 + 1.30B DINOv3 条件流匹配，84.3 万训练网格），通过负样本占用推演、四级共享邻居树 NeighborTree 与 S₃ 置换不变/奇偶等变面片头直接恢复流形三角网格。"
+            >A three-stage explicit mesh generation framework (~713M conv-free dual-graph sparse MeshVAE + R32 structure flow + 1.30B DINOv3-conditioned Latent Flow) over 843K &lt;50k-vertex meshes, featuring scheduled negative occupancy rollout, a shared [16, 64, 256, 1024] NeighborTree, and an S₃-invariant / odd-equivariant TriangleFaceHead.</p>
+          </div>
+        </article>
 
-            <h1>
-              <span data-zh="从有限视觉观测，构建<br><span class='hero-gradient'>显式三维生成基座与可驱动数字人</span>" data-en="Building <span class='hero-gradient'>Explicit 3D Generative Foundations</span> &amp; Animatable Digital Humans">从有限视觉观测，构建<br><span class="hero-gradient">显式三维生成基座与可驱动数字人</span></span>
-            </h1>
-
-            <p class="hero-tagline" data-zh="3D AIGC 基座模型 · 可驱动三维重建 · 世界模型与具身空间智能" data-en="3D AIGC Foundation Models · Animatable 3D Reconstruction · World Models &amp; Spatial AI">
-              3D AIGC 基座模型 · 可驱动三维重建 · 世界模型与具身空间智能
+        <!-- 2. HiFiAvatar -->
+        <article class="paper-row">
+          <div class="paper-thumb">
+            <img src="./assets/img/hifi-teaser.png" alt="HiFiAvatar teaser" />
+          </div>
+          <div>
+            <h3 class="paper-title">HiFiAvatar: Prior-Guided Gaussian Appearance Learning for High-Fidelity Animatable Head Avatars from Monocular Video</h3>
+            <p class="paper-authors"><strong>Xiaoqiang Shi</strong>, Zhenyu Yin, Feiqing Zhang, Chen Wang, Li Qin, Qingshuai Sun</p>
+            <p class="paper-venue"><em>ACM International Conference on Multimedia (<strong>ACM MM</strong>)</em>, 2026 &nbsp;<span class="venue-highlight">(CCF-A)</span></p>
+            <p class="paper-links">
+              <a href="https://xiaoqiangshi.github.io/HiFiAvatar-Homeproject/" target="_blank" rel="noopener">project page</a> &nbsp;/&nbsp;
+              <a href="https://doi.org/10.1145/3767308.3835338" target="_blank" rel="noopener">paper</a> &nbsp;/&nbsp;
+              <button class="link-btn" type="button" data-bib-toggle="bib-hifi">bibtex</button>
             </p>
+            <p class="paper-desc"
+              data-en="Distills monocular training frames into a frozen DINOv2 identity/texture prior dictionary queried by canonical Gaussians with UV surface-space decoding, achieving SOTA appearance fidelity at 230 FPS (512×512)."
+              data-zh="将单目训练视频提炼为冻结的 DINOv2 身份/纹理先验字典，结合规范空间跨注意力查询与 UV 表面空间解码，在多个基准取得最优重建质量并保持 230 FPS 实时渲染。"
+            >Distills monocular training frames into a frozen DINOv2 identity/texture prior dictionary queried by canonical Gaussians with UV surface-space decoding, achieving SOTA appearance fidelity at 230 FPS (512×512).</p>
+            <pre id="bib-hifi" class="bibtex-box">@inproceedings{shi2026hifiavatar,
+  title={HiFiAvatar: Prior-Guided Gaussian Appearance Learning for High-Fidelity Animatable Head Avatars from Monocular Video},
+  author={Shi, Xiaoqiang and Yin, Zhenyu and Zhang, Feiqing and Wang, Chen and Qin, Li and Sun, Qingshuai},
+  booktitle={Proceedings of the 34th ACM International Conference on Multimedia (MM '26)},
+  year={2026},
+  doi={10.1145/3767308.3835338}
+}</pre>
+          </div>
+        </article>
 
-            <p class="hero-bio" data-zh="我是<strong>中国科学院大学（中科院沈阳计算技术研究所）</strong>计算机应用技术专业硕博连读生（导师：尹震宇研究员），目前在<strong>北京易择智擎科技有限公司</strong>开展大规模显式三维网格生成实习研发（<strong>TopoMesh</strong>）。我的研究致力于将连续三维几何、离散流形拓扑与视觉先验统一到高保真、可直接进入图形与物理仿真管线的结构化三维表征中。" data-en="I am a Ph.D. candidate in Computer Application Technology at the <strong>University of Chinese Academy of Sciences (UCAS)</strong>, advised by Prof. Zhenyu Yin, and currently a Research Intern at <strong>Yize Zhiqing</strong> working on large-scale explicit 3D mesh generation (<strong>TopoMesh</strong>). My research unifies continuous geometry, discrete manifold topology, and foundation visual priors into structured 3D representations ready for graphics engines and physical simulation.">
-              我是<strong>中国科学院大学（中科院沈阳计算技术研究所）</strong>计算机应用技术专业硕博连读生（导师：尹震宇研究员），目前在<strong>北京易择智擎科技有限公司</strong>开展大规模显式三维网格生成实习研发（<strong>TopoMesh</strong>）。我的研究致力于将连续三维几何、离散流形拓扑与视觉先验统一到高保真、可直接进入图形与物理仿真管线的结构化三维表征中。
+        <!-- 3. CANVAS -->
+        <article class="paper-row">
+          <div class="paper-thumb">
+            <img src="./assets/img/canvas-method.png" alt="CANVAS pipeline" />
+          </div>
+          <div>
+            <h3 class="paper-title">CANVAS: Any-Shot Animatable 3D Gaussian Head Avatars from 1–K Monocular Portrait Frames</h3>
+            <p class="paper-authors"><strong>Xiaoqiang Shi</strong>, Zhenyu Yin, Guangjie Han, Feiqing Zhang, Chenshuo Li</p>
+            <p class="paper-venue"><em data-en="Submitted to IEEE Transactions on Image Processing (IEEE TIP), 2026" data-zh="IEEE Transactions on Image Processing (IEEE TIP) 在投，2026">Submitted to IEEE Transactions on Image Processing (IEEE TIP), 2026</em></p>
+            <p class="paper-links">
+              <a href="https://xiaoqiangshi.github.io/CANVAS-HomeProject/" target="_blank" rel="noopener">project page</a> &nbsp;/&nbsp;
+              <button class="link-btn" type="button" data-bib-toggle="bib-canvas">bibtex</button>
             </p>
+            <p class="paper-desc"
+              data-en="Formulates 1–K any-shot avatar reconstruction as feed-forward evidence accumulation on a shared multi-resolution FLAME UV atlas via visibility-aware, permutation-invariant set fusion (+2.30 dB PSNR from 1 to 16 frames at 58.9 FPS, without per-identity optimization)."
+              data-zh="在共享多分辨率 FLAME UV 高斯图谱上通过几何投影与可见性感知、排列不变的跨帧集合融合实现免逐身份优化前馈重建，1→16 帧输入下 HDTF PSNR 提升 2.30 dB，重演达 58.9 FPS。"
+            >Formulates 1–K any-shot avatar reconstruction as feed-forward evidence accumulation on a shared multi-resolution FLAME UV atlas via visibility-aware, permutation-invariant set fusion (+2.30 dB PSNR from 1 to 16 frames at 58.9 FPS, without per-identity optimization).</p>
+            <pre id="bib-canvas" class="bibtex-box">@article{shi2026canvas,
+  title={CANVAS: Any-Shot Animatable 3D Gaussian Head Avatars from 1--K Monocular Portrait Frames},
+  author={Shi, Xiaoqiang and Yin, Zhenyu and Han, Guangjie and Zhang, Feiqing and Li, Chenshuo},
+  journal={Submitted to IEEE Transactions on Image Processing},
+  year={2026}
+}</pre>
+          </div>
+        </article>
 
-            <div class="topic-pills">
-              <span class="topic-pill" data-zh="显式 3D Mesh 生成 (VAE + Flow)" data-en="Explicit 3D Mesh Generation">显式 3D Mesh 生成 (VAE + Flow)</span>
-              <span class="topic-pill" data-zh="稀疏体素与图对偶拓扑建模" data-en="Sparse Voxel &amp; Dual-Graph Topology">稀疏体素与图对偶拓扑建模</span>
-              <span class="topic-pill" data-zh="3D Gaussian Splatting 数字人" data-en="3D Gaussian Avatars">3D Gaussian Splatting 数字人</span>
-              <span class="topic-pill" data-zh="Sim-Ready 资产与世界模型" data-en="Sim-Ready Assets &amp; World Models">Sim-Ready 资产与世界模型</span>
-            </div>
-
-            <div class="cta-row">
-              <a class="btn btn-primary" href="./assets/pdf/Xiaoqiang_Shi_CV_2027.pdf" target="_blank" rel="noopener">
-                <span>📄</span>
-                <span data-zh="查看最新简历 (PDF)" data-en="Curriculum Vitae (PDF)">查看最新简历 (PDF)</span>
-              </a>
-              <a class="btn" href="https://github.com/XiaoQiangSHI" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn" href="https://scholar.google.com/citations?user=AGBRkgcAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Google Scholar</a>
-              <a class="btn" href="https://xiaoqiangshi.github.io/research-roadmaps/" target="_blank" rel="noopener">Open Research Roadmaps</a>
-              <button id="copy-email-btn" class="btn" type="button" title="shixiaoqiang21@mails.ucas.ac.cn">
-                <span>✉️</span>
-                <span>shixiaoqiang21@mails.ucas.ac.cn</span>
-              </button>
-            </div>
+        <!-- 4. 3DGA-Head -->
+        <article class="paper-row">
+          <div class="paper-thumb">
+            <img src="./assets/img/3dga-head-teaser.png" alt="3DGA-Head teaser" />
           </div>
-
-          <!-- Interactive 3D Representation Canvas -->
-          <div class="stage-card">
-            <div class="stage-header">
-              <span class="stage-label" data-zh="交互式三维表征示意" data-en="INTERACTIVE 3D REPRESENTATION">交互式三维表征示意</span>
-              <div class="mode-tabs" role="tablist">
-                <button class="mode-tab active" type="button" data-mode="mesh" data-zh="流形网格 Mesh" data-en="Manifold Mesh">流形网格 Mesh</button>
-                <button class="mode-tab" type="button" data-mode="octree" data-zh="稀疏体素 Octree" data-en="Sparse Octree">稀疏体素 Octree</button>
-                <button class="mode-tab" type="button" data-mode="splats" data-zh="3D 高斯 Splats" data-en="3D Gaussians">3D 高斯 Splats</button>
-              </div>
-            </div>
-            <canvas id="mesh-canvas" aria-label="Interactive 3D Mesh, Sparse Octree, and Gaussian Splatting Viewer"></canvas>
-            <div class="stage-footer">
-              <span data-zh="拖拽旋转 · 切换查看三维表征形态" data-en="Drag to orbit · Toggle 3D primitives">拖拽旋转 · 切换查看三维表征形态</span>
-              <span>3DGS → Octree → TopoMesh</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Key Highlights Strip -->
-        <div class="metrics-strip">
-          <div class="metric-box">
-            <div class="metric-val">~713M + 1.3B</div>
-            <div class="metric-desc" data-zh="TopoMesh 稀疏几何拓扑 VAE 与条件流匹配架构" data-en="TopoMesh Joint MeshVAE &amp; Conditional Latent Flow">TopoMesh 稀疏几何拓扑 VAE 与条件流匹配架构</div>
-          </div>
-          <div class="metric-box">
-            <div class="metric-val">843K Meshes</div>
-            <div class="metric-desc" data-zh="&lt;50k 顶点高精度三角网格预处理与拓扑掩码管线" data-en="Curated &lt;50k-Vertex Canonical 3D Mesh Pipeline">&lt;50k 顶点高精度三角网格预处理与拓扑掩码管线</div>
-          </div>
-          <div class="metric-box">
-            <div class="metric-val">230 FPS</div>
-            <div class="metric-desc" data-zh="HiFiAvatar (ACM MM'26) 先验引导高保真头部实时渲染" data-en="HiFiAvatar (ACM MM'26) Real-Time Avatar Rendering">HiFiAvatar (ACM MM'26) 先验引导高保真头部实时渲染</div>
-          </div>
-          <div class="metric-box">
-            <div class="metric-val">5× First/Co-1st</div>
-            <div class="metric-desc" data-zh="覆盖 ACM MM (CCF-A)、TCSVT、PR (SCI 一区 Top) 等" data-en="Papers across ACM MM (CCF-A), TCSVT, PR (SCI Q1 Top)">覆盖 ACM MM (CCF-A)、TCSVT、PR (SCI 一区 Top) 等</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Research Evolution Trajectory -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
           <div>
-            <div class="section-kicker">01 / RESEARCH TRAJECTORY</div>
-            <h2 class="section-title" data-zh="一条持续递进的三维智能主线" data-en="A Coherent Research Trajectory in 3D Intelligence">一条持续递进的三维智能主线</h2>
-            <p class="section-sub" data-zh="从二维实时像素感知出发，走向单目可驱动三维数字人，并进一步拓展至显式拓扑三维生成基座与具身空间智能。" data-en="Evolving from real-time 2D scene perception to animatable 3D digital humans, and scaling up to explicit topology-aware 3D generative foundation models.">从二维实时像素感知出发，走向单目可驱动三维数字人，并进一步拓展至显式拓扑三维生成基座与具身空间智能。</p>
-          </div>
-        </div>
-
-        <div class="trajectory-bar">
-          <div class="traj-step">
-            <span class="traj-phase">2023 – 2025 · FOUNDATION</span>
-            <h3 data-zh="实时二维视觉感知" data-en="Real-Time 2D Visual Perception">实时二维视觉感知</h3>
-            <p data-zh="BSSNet (TCSVT'24) · DPDNet · DSNet：聚焦受限算力下的多尺度特征融合、边缘高频保留与实时推理效率。" data-en="BSSNet (TCSVT'24) · DPDNet · DSNet: Multi-branch feature fusion, boundary detail preservation, and accuracy-latency trade-offs.">BSSNet (TCSVT'24) · DPDNet · DSNet：聚焦受限算力下的多尺度特征融合、边缘高频保留与实时推理效率。</p>
-          </div>
-          <div class="traj-step active-focus">
-            <span class="traj-phase">2025 – 2026 · 3D AVATARS</span>
-            <h3 data-zh="可驱动 3D 人体与头部建模" data-en="Animatable 3D Human &amp; Head Avatars">可驱动 3D 人体与头部建模</h3>
-            <p data-zh="3DGA (PR'26) · HiFiAvatar (ACM MM'26) · CANVAS：依次攻克骨骼/重心结构稳定、视觉先验高频外观恢复与 1–K 帧前馈泛化。" data-en="3DGA (PR'26) · HiFiAvatar (ACM MM'26) · CANVAS: Solving articulated motion fidelity, DINOv2 prior appearance, and 1–K any-shot feed-forward generalization.">3DGA (PR'26) · HiFiAvatar (ACM MM'26) · CANVAS：依次攻克骨骼/重心结构稳定、视觉先验高频外观恢复与 1–K 帧前馈泛化。</p>
-          </div>
-          <div class="traj-step active-focus">
-            <span class="traj-phase">2026 – NEXT · 3D FOUNDATION &amp; SPATIAL AI</span>
-            <h3 data-zh="拓扑感知 3D 生成基座与空间智能" data-en="Topology-Aware 3D Generation &amp; Spatial AI">拓扑感知 3D 生成基座与空间智能</h3>
-            <p data-zh="TopoMesh · Sim-Ready 3D · WAM/VLA：联合建模几何与离散流形连接关系，构建面向图形引擎与物理仿真的大规模三维生成模型。" data-en="TopoMesh · Sim-Ready 3D · WAM/VLA: Jointly modeling continuous geometry and manifold connectivity for simulation-ready 3D assets and world models.">TopoMesh · Sim-Ready 3D · WAM/VLA：联合建模几何与离散流形连接关系，构建面向图形引擎与物理仿真的大规模三维生成模型。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Research Section -->
-    <section id="featured" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker">02 / FEATURED RESEARCH</div>
-            <h2 class="section-title" data-zh="代表性研究工作" data-en="Featured Research Works">代表性研究工作</h2>
-          </div>
-        </div>
-
-        <div class="work-stack">
-          <!-- Card 1: TopoMesh (Flagship) -->
-          <article class="work-card flagship">
-            <div class="work-top">
-              <div>
-                <div class="work-badges">
-                  <span class="venue-badge" data-zh="旗舰在研 · 易择智擎实习项目" data-en="Flagship Ongoing · Research Intern @ Yize Zhiqing">旗舰在研 · 易择智擎实习项目</span>
-                  <span class="venue-badge indigo">~713M MeshVAE + 1.30B Flow</span>
-                  <span class="venue-badge emerald">843K &lt;50K-Vertex Meshes</span>
-                </div>
-                <h3 class="work-title">TopoMesh</h3>
-                <p class="work-subtitle" data-zh="面向 10k–50k 高精度显式 3D Mesh 的几何、拓扑与等变有向面片联合生成基座" data-en="Joint Geometry, Multi-Scale Topology, and Equivariant Oriented Face Generation for High-Resolution 3D Meshes">面向 10k–50k 高精度显式 3D Mesh 的几何、拓扑与等变有向面片联合生成基座</p>
-              </div>
-            </div>
-
-            <div class="work-visual-full">
-              <img src="./assets/img/topomesh-arch.svg" alt="TopoMesh Three-Stage Architecture Diagram" data-zoom />
-            </div>
-
-            <div class="flagship-points">
-              <div class="fp-item">
-                <strong data-zh="对偶几何与无卷积稀疏主干" data-en="Dual-Graph Geometry &amp; Sparse Backbone">对偶几何与无卷积稀疏主干</strong>
-                <span data-zh="提取半边面价数与二面角折痕特征，经内角加权 <code>FaceDualAggregation</code> 融入顶点；细层 (1024³–128³) 采用 3D Morton 序列化移位窗注意力 + 3D RoPE + QK-RMSNorm，粗层全局自注意力压缩至 32³×64 潜空间。" data-en="Encodes half-edge valence and dihedral creases via angle-weighted <code>FaceDualAggregation</code>, compressing 1024³ sparse vertices into a 32³×64 latent space via 3D Morton shifted-window &amp; global Transformers.">提取半边面价数与二面角折痕特征，经内角加权 <code>FaceDualAggregation</code> 融入顶点；细层 (1024³–128³) 采用 3D Morton 序列化移位窗注意力 + 3D RoPE + QK-RMSNorm，粗层全局自注意力压缩至 32³×64 潜空间。</span>
-              </div>
-              <div class="fp-item">
-                <strong data-zh="防雪崩占用推演与分层邻居树" data-en="Negative Rollout &amp; Shared NeighborTree">防雪崩占用推演与分层邻居树</strong>
-                <span data-zh="设计 15% 高置信假阳性下推置零监督（Negative Occupancy Rollout）消除 5 级级联解码误差；构建 [16, 64, 256, 1024] 四级共享空间邻居树 <code>NeighborTree</code> 分层剪枝恢复边连接，规避 O(V²) 全顶点枚举。" data-en="Eliminates 5-stage cascading exposure bias via Scheduled Negative Occupancy Rollout, while pruning candidate edges across [16, 64, 256, 1024] via a shared multi-scale <code>NeighborTree</code> without O(V²) enumeration.">设计 15% 高置信假阳性下推置零监督（Negative Occupancy Rollout）消除 5 级级联解码误差；构建 [16, 64, 256, 1024] 四级共享空间邻居树 <code>NeighborTree</code> 分层剪枝恢复边连接，规避 O(V²) 全顶点枚举。</span>
-              </div>
-              <div class="fp-item">
-                <strong data-zh="S₃/奇偶等变面片头与 1.30B 条件流" data-en="Equivariant Face Head &amp; 1.30B Flow">S₃/奇偶等变面片头与 1.30B 条件流</strong>
-                <span data-zh="基于度数定向提取候选 3-clique，提出严格 S₃ 置换不变（剔除伪孔洞封盖）与奇偶等变（全局一致外向法向绕序）的 <code>TriangleFaceHead</code>，并衔接 DINOv3 引导的 1.30B 条件流匹配单图生成管线。" data-en="Extracts degree-oriented 3-cliques for an S₃-invariant existence &amp; odd-equivariant winding <code>TriangleFaceHead</code>, paired with a 1.30B DINOv3-conditioned <code>JointLatentFlowModel</code> for image-to-mesh synthesis.">基于度数定向提取候选 3-clique，提出严格 S₃ 置换不变（剔除伪孔洞封盖）与奇偶等变（全局一致外向法向绕序）的 <code>TriangleFaceHead</code>，并衔接 DINOv3 引导的 1.30B 条件流匹配单图生成管线。</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 2: HiFiAvatar -->
-          <article class="work-card">
-            <div class="work-top">
-              <div>
-                <div class="work-badges">
-                  <span class="venue-badge emerald">ACM Multimedia 2026 · CCF-A</span>
-                  <span class="venue-badge" data-zh="第一作者 · 已发表" data-en="First Author · Published">第一作者 · 已发表</span>
-                  <span class="venue-badge indigo">230 FPS @ 512²</span>
-                </div>
-                <h3 class="work-title">HiFiAvatar</h3>
-                <p class="work-subtitle">Prior-Guided Gaussian Appearance Learning for High-Fidelity Animatable Head Avatars from Monocular Video</p>
-              </div>
-              <div class="work-links">
-                <a class="mini-btn" href="https://xiaoqiangshi.github.io/HiFiAvatar-Homeproject/" target="_blank" rel="noopener" data-zh="🌐 项目主页" data-en="🌐 Project Page">🌐 项目主页</a>
-                <button class="mini-btn" type="button" data-bib="hifiavatar">📋 BibTeX</button>
-              </div>
-            </div>
-
-            <div class="work-body-split">
-              <div class="work-media-box">
-                <img id="hifi-img" src="./assets/img/hifi-teaser.png" alt="HiFiAvatar Teaser" data-zoom />
-                <div class="media-switch">
-                  <span data-zh="点击图片可放大查看细节" data-en="Click image to zoom">点击图片可放大查看细节</span>
-                  <div class="switch-pills">
-                    <button class="switch-pill active" type="button" data-target="hifi-img" data-src="./assets/img/hifi-teaser.png" data-zh="任务总览" data-en="Teaser">任务总览</button>
-                    <button class="switch-pill" type="button" data-target="hifi-img" data-src="./assets/img/hifi-qual.png" data-zh="高频细节对比" data-en="Detail Comparison">高频细节对比</button>
-                  </div>
-                </div>
-              </div>
-              <ul class="work-points">
-                <li data-zh="<strong>核心挑战：</strong>单目视频视角稀疏且身份高频外观约束不足，直接逐点回归 3DGS 颜色极易退化为过平滑的“平均模糊”结果。" data-en="<strong>Problem:</strong> Sparse monocular views under-constrain high-frequency facial appearance, causing direct per-Gaussian RGB optimization to produce over-smoothed details."><strong>核心挑战：</strong>单目视频视角稀疏且身份高频外观约束不足，直接逐点回归 3DGS 颜色极易退化为过平滑的“平均模糊”结果。</li>
-                <li data-zh="<strong>先验引导外观解码：</strong>从训练视频提取冻结 DINOv2 多尺度视觉特征聚合为紧凑身份/纹理先验字典；规范空间高斯经 Cross-Attention 逐点查询先验，融合局部点特征后在 UV 表面空间预测 RGB。" data-en="<strong>Method:</strong> Aggregates frozen DINOv2 tokens into a compact subject-specific prior dictionary; canonical Gaussians query priors via cross-attention and decode sharp RGB in UV surface space."><strong>先验引导外观解码：</strong>从训练视频提取冻结 DINOv2 多尺度视觉特征聚合为紧凑身份/纹理先验字典；规范空间高斯经 Cross-Attention 逐点查询先验，融合局部点特征后在 UV 表面空间预测 RGB。</li>
-                <li data-zh="<strong>性能表现：</strong>在 INSTA、PointAvatar、NerFace 上取得平均 PSNR / SSIM / LPIPS 全面最优，EmoTalk3D 上取得 SSIM / LPIPS 最优；缓存主体外观后推理免除主干重复前向，在 RTX 3090 Ti 上达 <strong>230 FPS</strong>。" data-en="<strong>Impact:</strong> Achieves SOTA PSNR/SSIM/LPIPS across INSTA, PointAvatar, and NerFace, and best SSIM/LPIPS on EmoTalk3D; caching appearance enables <strong>230 FPS</strong> rendering at 512×512 on an RTX 3090 Ti."><strong>性能表现：</strong>在 INSTA、PointAvatar、NerFace 上取得平均 PSNR / SSIM / LPIPS 全面最优，EmoTalk3D 上取得 SSIM / LPIPS 最优；缓存主体外观后推理免除主干重复前向，在 RTX 3090 Ti 上达 <strong>230 FPS</strong>。</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Card 3: CANVAS -->
-          <article class="work-card">
-            <div class="work-top">
-              <div>
-                <div class="work-badges">
-                  <span class="venue-badge indigo" data-zh="IEEE TIP 在投 · CCF-A / SCI 一区 Top" data-en="IEEE TIP (Under Review) · CCF-A / SCI Q1 Top">IEEE TIP 在投 · CCF-A / SCI 一区 Top</span>
-                  <span class="venue-badge" data-zh="第一作者 · 1–K 任意帧前馈" data-en="First Author · 1–K Any-Shot">第一作者 · 1–K 任意帧前馈</span>
-                </div>
-                <h3 class="work-title">CANVAS</h3>
-                <p class="work-subtitle">Any-Shot Animatable 3D Gaussian Head Avatars from 1–K Monocular Portrait Frames</p>
-              </div>
-              <div class="work-links">
-                <a class="mini-btn" href="https://xiaoqiangshi.github.io/CANVAS-HomeProject/" target="_blank" rel="noopener" data-zh="🌐 项目主页" data-en="🌐 Project Page">🌐 项目主页</a>
-                <button class="mini-btn" type="button" data-bib="canvas">📋 BibTeX</button>
-              </div>
-            </div>
-
-            <div class="work-body-split">
-              <div class="work-media-box">
-                <img src="./assets/img/canvas-method.png" alt="CANVAS Pipeline" data-zoom />
-                <div class="media-switch">
-                  <span data-zh="共享 FLAME UV 锚点与可见性感知集合聚合框架" data-en="Shared FLAME UV Atlas &amp; Visibility-Aware Set Fusion">共享 FLAME UV 锚点与可见性感知集合聚合框架</span>
-                </div>
-              </div>
-              <ul class="work-points">
-                <li data-zh="<strong>核心挑战：</strong>现有头部重建多限定固定输入帧数或依赖耗时的新身份逐人优化（TTO），难以用单一前馈模型弹性融合 1 张照片到多帧视频的不确定观测。" data-en="<strong>Problem:</strong> Existing avatar methods either assume a fixed input frame count or require costly per-identity test-time optimization, failing to flexibly fuse arbitrary 1–K portrait frames."><strong>核心挑战：</strong>现有头部重建多限定固定输入帧数或依赖耗时的新身份逐人优化（TTO），难以用单一前馈模型弹性融合 1 张照片到多帧视频的不确定观测。</li>
-                <li data-zh="<strong>统一证据累积框架：</strong>在 FLAME 表面定义多分辨率 UV 高斯图谱锚点，通过三维几何投影对齐多尺度视觉特征；结合帧内跨尺度融合与<strong>可见性感知、排列不变（Permutation-Invariant）的跨帧集合聚合</strong>，一次前馈解码规范空间高斯。" data-en="<strong>Method:</strong> Projects multi-scale features onto a shared multi-resolution FLAME UV Gaussian atlas, performing within-image scale fusion followed by visibility-aware, permutation-invariant cross-frame set aggregation."><strong>统一证据累积框架：</strong>在 FLAME 表面定义多分辨率 UV 高斯图谱锚点，通过三维几何投影对齐多尺度视觉特征；结合帧内跨尺度融合与<strong>可见性感知、排列不变（Permutation-Invariant）的跨帧集合聚合</strong>，一次前馈解码规范空间高斯。</li>
-                <li data-zh="<strong>零样本跨帧扩展：</strong>仅用 1–4 帧训练即可零样本扩展至 16 帧推理且免逐身份优化；输入由 1 帧增至 16 帧时 HDTF PSNR 稳定提升 <strong>+2.30 dB</strong>，重演速度达 <strong>58.9 FPS</strong>。" data-en="<strong>Impact:</strong> Trained with only 1–4 frames yet generalizes zero-shot up to 16 frames without per-subject tuning, boosting HDTF PSNR by <strong>+2.30 dB</strong> (1→16 frames) at <strong>58.9 FPS</strong>."><strong>零样本跨帧扩展：</strong>仅用 1–4 帧训练即可零样本扩展至 16 帧推理且免逐身份优化；输入由 1 帧增至 16 帧时 HDTF PSNR 稳定提升 <strong>+2.30 dB</strong>，重演速度达 <strong>58.9 FPS</strong>。</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Card 4: 3DGA Body & Head -->
-          <article class="work-card">
-            <div class="work-top">
-              <div>
-                <div class="work-badges">
-                  <span class="venue-badge emerald">Pattern Recognition 2026 · SCI Q1 Top</span>
-                  <span class="venue-badge indigo" data-zh="IEEE TMM 在投 (Head 3DGA)" data-en="IEEE TMM Sub. (Head 3DGA)">IEEE TMM 在投 (Head 3DGA)</span>
-                </div>
-                <h3 class="work-title" data-zh="3DGA 系列（可驱动人体与拓扑感知头部）" data-en="3DGA Series (Animatable Body &amp; Topology-Aware Head)">3DGA 系列（可驱动人体与拓扑感知头部）</h3>
-                <p class="work-subtitle">Deformable &amp; Topology-Aware 3D Gaussian Avatars with Parametric Mesh Constraints</p>
-              </div>
-              <div class="work-links">
-                <a class="mini-btn" href="https://github.com/XiaoQiangSHI/3DGA-3D-Avatar-Animation-from-Monocular-Video-via-Deformable-Gaussian-Splatting" target="_blank" rel="noopener">💻 Body Repo</a>
-                <a class="mini-btn" href="https://github.com/XiaoQiangSHI/3DGA-Head-Project" target="_blank" rel="noopener">🌐 Head Project</a>
-                <button class="mini-btn" type="button" data-bib="body3dga">📋 BibTeX</button>
-              </div>
-            </div>
-
-            <div class="work-body-split">
-              <div class="work-media-box">
-                <img id="dga-img" src="./assets/img/3dga-method.png" alt="3DGA Pipeline" data-zoom />
-                <div class="media-switch">
-                  <span data-zh="20 分钟快速建模 · 140 FPS · 减少 12× 高斯冗余" data-en="20-min Modeling · 140 FPS · 12× Fewer Gaussians">20 分钟快速建模 · 140 FPS · 减少 12× 高斯冗余</span>
-                  <div class="switch-pills">
-                    <button class="switch-pill active" type="button" data-target="dga-img" data-src="./assets/img/3dga-method.png" data-zh="方法框架" data-en="Framework">方法框架</button>
-                    <button class="switch-pill" type="button" data-target="dga-img" data-src="./assets/img/3dga-render.png" data-zh="显式点云结构" data-en="3D Gaussians">显式点云结构</button>
-                  </div>
-                </div>
-              </div>
-              <ul class="work-points">
-                <li data-zh="<strong>人体骨骼约束建模（Body 3DGA，PR 2026）：</strong>提出 SMPL 引导的近邻 LBS 蒙皮权重监督与结合梯度/局部密度的自适应增密策略，显著消除关节大姿态运动伪影与无效点冗余，实现 <strong>20 分钟建模、140 FPS 实时渲染与 12× 高斯压缩</strong>。" data-en="<strong>Body 3DGA (Pattern Recognition 2026):</strong> Introduces SMPL-guided LBS skinning supervision and density-aware adaptive densification, eliminating joint deformation artifacts while achieving <strong>20-min training, 140 FPS rendering, and 12× Gaussian reduction</strong>."><strong>人体骨骼约束建模（Body 3DGA，PR 2026）：</strong>提出 SMPL 引导的近邻 LBS 蒙皮权重监督与结合梯度/局部密度的自适应增密策略，显著消除关节大姿态运动伪影与无效点冗余，实现 <strong>20 分钟建模、140 FPS 实时渲染与 12× 高斯压缩</strong>。</li>
-                <li data-zh="<strong>头部重心拓扑建模（Head 3DGA，IEEE TMM 在投）：</strong>针对面部极端表情形变，构建基于 FLAME 网格面片重心参数化（Barycentric Parameterization）的局部绑定与分层增密机制，大幅增强嘴部、眼周几何贴合度与跨身份驱动稳定性。" data-en="<strong>Head 3DGA (Submitted to IEEE TMM):</strong> Designs barycentric parameterization on FLAME triangles with hierarchical densification, preserving crisp geometry and cross-identity reenactment stability under extreme facial expressions."><strong>头部重心拓扑建模（Head 3DGA，IEEE TMM 在投）：</strong>针对面部极端表情形变，构建基于 FLAME 网格面片重心参数化（Barycentric Parameterization）的局部绑定与分层增密机制，大幅增强嘴部、眼周几何贴合度与跨身份驱动稳定性。</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Publications List -->
-    <section id="publications" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker">03 / PUBLICATIONS &amp; PATENTS</div>
-            <h2 class="section-title" data-zh="学术论文与发明专利" data-en="Selected Publications &amp; Patents">学术论文与发明专利</h2>
-          </div>
-          <div class="filter-tabs">
-            <button class="filter-btn active" type="button" data-filter="all" data-zh="全部" data-en="All">全部</button>
-            <button class="filter-btn" type="button" data-filter="3d" data-zh="3D 数字人与生成" data-en="3D Avatars &amp; Generation">3D 数字人与生成</button>
-            <button class="filter-btn" type="button" data-filter="vision" data-zh="实时视觉感知" data-en="Real-Time Vision">实时视觉感知</button>
-          </div>
-        </div>
-
-        <div class="pub-list">
-          <div class="pub-item" data-cat="3d">
-            <div class="pub-venue">ACM MM<small>2026 · CCF-A</small></div>
-            <div>
-              <h4 class="pub-title">HiFiAvatar: Prior-Guided Gaussian Appearance Learning for High-Fidelity Animatable Head Avatars from Monocular Video</h4>
-              <p class="pub-authors"><strong>Xiaoqiang Shi</strong>, Zhenyu Yin, et al.</p>
-              <div class="pub-meta" data-zh="第一作者 · 已发表 · CCF A 类顶会" data-en="First Author · Published · CCF-A Conference">第一作者 · 已发表 · CCF A 类顶会</div>
-            </div>
-            <div class="pub-actions">
-              <a class="mini-btn" href="https://xiaoqiangshi.github.io/HiFiAvatar-Homeproject/" target="_blank" rel="noopener">Project</a>
-              <button class="mini-btn" type="button" data-bib="hifiavatar">BibTeX</button>
-            </div>
-          </div>
-
-          <div class="pub-item" data-cat="3d">
-            <div class="pub-venue">Pattern Recog.<small>2026 · Q1 Top</small></div>
-            <div>
-              <h4 class="pub-title">3DGA: 3D Avatar Animation from Monocular Video via Deformable Gaussian Splatting</h4>
-              <p class="pub-authors">Zhenyu Yin, <strong>Xiaoqiang Shi*</strong> (Co-First Author), Feiqing Zhang, Dong Li, Lin Nie, Li Qin</p>
-              <div class="pub-meta" data-zh="共同第一作者（导师一作）· 已发表 · 中科院 SCI 一区 Top / CCF B (IF 9.1)" data-en="Co-First Author (Advisor 1st) · Published · CAS SCI Q1 Top / CCF-B (IF 9.1)">共同第一作者（导师一作）· 已发表 · 中科院 SCI 一区 Top / CCF B (IF 9.1)</div>
-            </div>
-            <div class="pub-actions">
-              <a class="mini-btn" href="https://github.com/XiaoQiangSHI/3DGA-3D-Avatar-Animation-from-Monocular-Video-via-Deformable-Gaussian-Splatting" target="_blank" rel="noopener">Code</a>
-              <button class="mini-btn" type="button" data-bib="body3dga">BibTeX</button>
-            </div>
-          </div>
-
-          <div class="pub-item" data-cat="vision">
-            <div class="pub-venue">IEEE TCSVT<small>2024 · Q1 Top</small></div>
-            <div>
-              <h4 class="pub-title">BSSNet: A Real-Time Semantic Segmentation Network for Road Scenes Inspired From AutoEncoder</h4>
-              <p class="pub-authors"><strong>Xiaoqiang Shi</strong>, Zhenyu Yin, Guangjie Han, Wenzhuo Liu, Li Qin, Yuanguo Bi, Shurui Li</p>
-              <div class="pub-meta" data-zh="第一作者 · 已发表 · 中科院 SCI 一区 Top / CCF B (IF 10.8)" data-en="First Author · Published · CAS SCI Q1 Top / CCF-B (IF 10.8)">第一作者 · 已发表 · 中科院 SCI 一区 Top / CCF B (IF 10.8)</div>
-            </div>
-            <div class="pub-actions">
-              <button class="mini-btn" type="button" data-bib="bssnet">BibTeX</button>
-            </div>
-          </div>
-
-          <div class="pub-item" data-cat="3d">
-            <div class="pub-venue">IEEE TIP<small>Under Review</small></div>
-            <div>
-              <h4 class="pub-title">CANVAS: Any-Shot Animatable 3D Gaussian Head Avatars from 1–K Monocular Portrait Frames</h4>
-              <p class="pub-authors"><strong>Xiaoqiang Shi</strong>, Zhenyu Yin, et al.</p>
-              <div class="pub-meta" data-zh="第一作者 · 在投 · 中科院 SCI 一区 Top / CCF A (IF 15.3)" data-en="First Author · Under Review · CAS SCI Q1 Top / CCF-A (IF 15.3)">第一作者 · 在投 · 中科院 SCI 一区 Top / CCF A (IF 15.3)</div>
-            </div>
-            <div class="pub-actions">
-              <a class="mini-btn" href="https://xiaoqiangshi.github.io/CANVAS-HomeProject/" target="_blank" rel="noopener">Project</a>
-              <button class="mini-btn" type="button" data-bib="canvas">BibTeX</button>
-            </div>
-          </div>
-
-          <div class="pub-item" data-cat="3d">
-            <div class="pub-venue">IEEE TMM<small>Under Review</small></div>
-            <div>
-              <h4 class="pub-title">3DGA: Topology-Aware 3D Gaussian Head Avatars with Barycentric Parameterization and Hierarchical Densification</h4>
-              <p class="pub-authors"><strong>Xiaoqiang Shi</strong>, Zhenyu Yin, et al.</p>
-              <div class="pub-meta" data-zh="第一作者 · 在投 · 中科院 SCI 一区 Top / CCF A (IF 9.9)" data-en="First Author · Under Review · CAS SCI Q1 Top / CCF-A (IF 9.9)">第一作者 · 在投 · 中科院 SCI 一区 Top / CCF A (IF 9.9)</div>
-            </div>
-            <div class="pub-actions">
-              <a class="mini-btn" href="https://github.com/XiaoQiangSHI/3DGA-Head-Project" target="_blank" rel="noopener">Project</a>
-              <button class="mini-btn" type="button" data-bib="head3dga">BibTeX</button>
-            </div>
-          </div>
-
-          <div class="pub-item" data-cat="vision">
-            <div class="pub-venue">Adv. Intell.<small>2024 · Wiley</small></div>
-            <div>
-              <h4 class="pub-title">Ultrafast-and-Ultralight ConvNet-Based Intelligent Monitoring System for Diagnosing Early-Stage Mpox Anytime and Anywhere</h4>
-              <p class="pub-authors">Yubiao Yue, <strong>Xiaoqiang Shi*</strong> (Co-First Author), Li Qin, et al. · <em>Advanced Intelligent Systems</em>, 2024</p>
-              <div class="pub-meta" data-zh="共同第一作者 · 另发表 ICCSN 2025（一作）、IEEE ICCC 2023 实时分割论文及受理国家发明专利 3 项" data-en="Co-First Author · Plus first/co-first papers in ICCSN 2025 &amp; IEEE ICCC 2023, and 3 Chinese Invention Patents">共同第一作者 · 另发表 ICCSN 2025（一作）、IEEE ICCC 2023 实时分割论文及受理国家发明专利 3 项</div>
-            </div>
-            <div class="pub-actions"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Open Research Roadmaps Spotlight -->
-    <section id="opensource" class="section">
-      <div class="container">
-        <div class="roadmap-banner">
-          <div>
-            <div class="section-kicker">04 / OPEN-SOURCE KNOWLEDGE ENGINEERING</div>
-            <h2 class="section-title" style="margin-bottom: 10px;">Open Research Roadmaps</h2>
-            <p class="section-sub" style="margin-bottom: 18px;" data-zh="我发起并开源维护的交互式学术问题演进图谱：将“论文客观事实”与“技术路线演进判断”解耦，通过结构化 Schema 与自动化 CI 校验，清晰追踪每个方向的核心瓶颈、继承替代关系与代码生态。" data-en="An open-source interactive research knowledge graph I built to track problem-solution evolution across AI frontiers—decoupling objective paper metadata from evolutionary lineage with schema validation and CI checks.">
-              我发起并开源维护的交互式学术问题演进图谱：将“论文客观事实”与“技术路线演进判断”解耦，通过结构化 Schema 与自动化 CI 校验，清晰追踪每个方向的核心瓶颈、继承替代关系与代码生态。
+            <h3 class="paper-title">3DGA: Topology-Aware 3D Gaussian Head Avatars with Barycentric Parameterization and Hierarchical Densification</h3>
+            <p class="paper-authors"><strong>Xiaoqiang Shi*</strong>, Zhenyu Yin*, Guangjie Han, Feiqing Zhang, Li Qin, Qingshuai Sun</p>
+            <p class="paper-venue"><em data-en="Submitted to IEEE Transactions on Multimedia (IEEE TMM), 2026" data-zh="IEEE Transactions on Multimedia (IEEE TMM) 在投，2026">Submitted to IEEE Transactions on Multimedia (IEEE TMM), 2026</em></p>
+            <p class="paper-links">
+              <a href="https://xiaoqiangshi.github.io/3DGA-Head-Project/" target="_blank" rel="noopener">project page</a> &nbsp;/&nbsp;
+              <a href="https://github.com/XiaoQiangSHI/3DGA-Head-Project" target="_blank" rel="noopener">code</a> &nbsp;/&nbsp;
+              <button class="link-btn" type="button" data-bib-toggle="bib-head3dga">bibtex</button>
             </p>
-            <div class="cta-row">
-              <a class="btn btn-primary" href="https://xiaoqiangshi.github.io/research-roadmaps/" target="_blank" rel="noopener" data-zh="访问在线交互路线图 ↗" data-en="Explore Interactive Roadmaps ↗">访问在线交互路线图 ↗</a>
-              <a class="btn" href="https://github.com/XiaoQiangSHI/research-roadmaps" target="_blank" rel="noopener">GitHub Repo</a>
-            </div>
+            <p class="paper-desc"
+              data-en="Eliminates triangle-detachment dragging artifacts in mesh-embedded 3DGS via constrained barycentric-normal parameterization on FLAME patches and facial semantic-aware hierarchical densification."
+              data-zh="提出基于 FLAME 面片重心坐标与法向位移的局部几何参数化及面部语义感知的分层增密策略，彻底消除大表情形变下的高斯脱网拖拽伪影。"
+            >Eliminates triangle-detachment dragging artifacts in mesh-embedded 3DGS via constrained barycentric-normal parameterization on FLAME patches and facial semantic-aware hierarchical densification.</p>
+            <pre id="bib-head3dga" class="bibtex-box">@article{shi2026topology3dga,
+  title={3DGA: Topology-Aware 3D Gaussian Head Avatars with Barycentric Parameterization and Hierarchical Densification},
+  author={Shi, Xiaoqiang and Yin, Zhenyu and Han, Guangjie and Zhang, Feiqing and Qin, Li and Sun, Qingshuai},
+  journal={Submitted to IEEE Transactions on Multimedia},
+  year={2026}
+}</pre>
           </div>
+        </article>
 
-          <div class="roadmap-cards">
-            <a class="rm-card" href="https://xiaoqiangshi.github.io/research-roadmaps/roadmaps/3d-aigc/" target="_blank" rel="noopener">
-              <span>ROADMAP · 01</span>
-              <h4 data-zh="3D AIGC 演进路线图" data-en="3D AIGC Evolution">3D AIGC 演进路线图</h4>
-              <p data-zh="从 SDS 优化、多视图扩散、前馈 LRM 到原生稀疏 3D VAE/DiT 与显式拓扑网格生成。" data-en="From SDS &amp; multi-view diffusion to native sparse 3D VAE/DiT and explicit manifold mesh generation.">从 SDS 优化、多视图扩散、前馈 LRM 到原生稀疏 3D VAE/DiT 与显式拓扑网格生成。</p>
-            </a>
-            <a class="rm-card" href="https://xiaoqiangshi.github.io/research-roadmaps/roadmaps/embodied-ai/" target="_blank" rel="noopener">
-              <span>ROADMAP · 02</span>
-              <h4 data-zh="具身智能与世界模型路线图" data-en="Embodied AI &amp; World Models">具身智能与世界模型路线图</h4>
-              <p data-zh="系统梳理 VLA 动作分块、扩散/流匹配策略、WAM 未来状态预测与跨本体泛化。" data-en="Tracking VLA action chunking, diffusion/flow policies, World-Action Models (WAM), and sim-to-real.">系统梳理 VLA 动作分块、扩散/流匹配策略、WAM 未来状态预测与跨本体泛化。</p>
-            </a>
+        <!-- 5. 3DGA-Body -->
+        <article class="paper-row">
+          <div class="paper-thumb">
+            <img src="./assets/img/3dga-method.png" alt="3DGA pipeline" />
           </div>
-        </div>
+          <div>
+            <h3 class="paper-title">3DGA: 3D Avatar Animation from Monocular Video via Deformable Gaussian Splatting</h3>
+            <p class="paper-authors">Zhenyu Yin*, <strong>Xiaoqiang Shi*</strong> (*Equal contribution), Feiqing Zhang, Dong Li, Lin Nie, Li Qin</p>
+            <p class="paper-venue"><em>Pattern Recognition</em>, 2026 &nbsp;<span class="venue-highlight">(SCI Q1 Top, IF 9.1)</span></p>
+            <p class="paper-links">
+              <a href="https://github.com/XiaoQiangSHI/3DGA-3D-Avatar-Animation-from-Monocular-Video-via-Deformable-Gaussian-Splatting" target="_blank" rel="noopener">code</a> &nbsp;/&nbsp;
+              <button class="link-btn" type="button" data-bib-toggle="bib-body3dga">bibtex</button>
+            </p>
+            <p class="paper-desc"
+              data-en="Combines SMPL-guided LBS skinning weight supervision with density-aware Gaussian densification for articulated human avatars, achieving 20-minute reconstruction, 140 FPS real-time rendering, and 12× fewer Gaussians."
+              data-zh="结合 SMPL 引导的近邻 LBS 蒙皮权重监督与局部密度感知自适应增密，实现 20 分钟人体建模、140 FPS 实时渲染并减少 12 倍高斯冗余。"
+            >Combines SMPL-guided LBS skinning weight supervision with density-aware Gaussian densification for articulated human avatars, achieving 20-minute reconstruction, 140 FPS real-time rendering, and 12× fewer Gaussians.</p>
+            <pre id="bib-body3dga" class="bibtex-box">@article{yin20263dga,
+  title={3DGA: 3D Avatar Animation from Monocular Video via Deformable Gaussian Splatting},
+  author={Yin, Zhenyu and Shi, Xiaoqiang and Zhang, Feiqing and Li, Dong and Nie, Lin and Qin, Li},
+  journal={Pattern Recognition},
+  year={2026}
+}</pre>
+          </div>
+        </article>
+
+        <!-- 6. BSSNet -->
+        <article class="paper-row">
+          <div class="paper-thumb">
+            <img src="./assets/img/bssnet-teaser.png" alt="BSSNet architecture" />
+          </div>
+          <div>
+            <h3 class="paper-title">BSSNet: A Real-Time Semantic Segmentation Network for Road Scenes Inspired From AutoEncoder</h3>
+            <p class="paper-authors"><strong>Xiaoqiang Shi</strong>, Zhenyu Yin, Guangjie Han, Wenzhuo Liu, Li Qin, Yuanguo Bi, Shurui Li</p>
+            <p class="paper-venue"><em>IEEE Transactions on Circuits and Systems for Video Technology (<strong>IEEE TCSVT</strong>)</em>, 2024 &nbsp;<span class="venue-highlight">(SCI Q1 Top, IF 10.8)</span></p>
+            <p class="paper-links">
+              <button class="link-btn" type="button" data-bib-toggle="bib-bssnet">bibtex</button>
+            </p>
+            <p class="paper-desc"
+              data-en="An autoencoder-inspired dual-branch real-time semantic segmentation architecture that preserves fine spatial boundaries alongside global context on Cityscapes and CamVid."
+              data-zh="受自编码器启发的道路场景实时语义分割网络，在受限推理预算下兼顾精细边缘结构保留与多尺度上下文融合。"
+            >An autoencoder-inspired dual-branch real-time semantic segmentation architecture that preserves fine spatial boundaries alongside global context on Cityscapes and CamVid.</p>
+            <pre id="bib-bssnet" class="bibtex-box">@article{shi2024bssnet,
+  title={BSSNet: A Real-Time Semantic Segmentation Network for Road Scenes Inspired From AutoEncoder},
+  author={Shi, Xiaoqiang and Yin, Zhenyu and Han, Guangjie and Liu, Wenzhuo and Qin, Li and Bi, Yuanguo and Li, Shurui},
+  journal={IEEE Transactions on Circuits and Systems for Video Technology},
+  year={2024}
+}</pre>
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <!-- Experience, Education & Honors -->
-    <section id="experience" class="section">
-      <div class="container">
-        <div class="dual-grid">
-          <div class="info-panel">
-            <h3 data-zh="🎓 教育与研发经历" data-en="🎓 Education &amp; Research Experience">🎓 教育与研发经历</h3>
-            <div class="timeline-list">
-              <div class="tl-item">
-                <div class="tl-time">2026.08 – Present</div>
-                <div class="tl-role" data-zh="3D 生成算法实习生（TopoMesh）" data-en="3D Generation Research Intern (TopoMesh)">3D 生成算法实习生（TopoMesh）</div>
-                <p class="tl-org" data-zh="北京易择智擎科技有限公司 · 显式高精度 3D Mesh 联合几何拓扑生成基座" data-en="Beijing Yize Zhiqing Technology · Large-scale explicit 3D mesh &amp; topology foundation models">北京易择智擎科技有限公司 · 显式高精度 3D Mesh 联合几何拓扑生成基座</p>
-              </div>
-              <div class="tl-item">
-                <div class="tl-time">2021.09 – 2027.06 (Expected)</div>
-                <div class="tl-role" data-zh="计算机应用技术 · 硕博连读（工学博士）" data-en="Ph.D. in Computer Application Technology (Combined M.S.–Ph.D.)">计算机应用技术 · 硕博连读（工学博士）</div>
-                <p class="tl-org" data-zh="中国科学院大学 / 中科院沈阳计算技术研究所 · GPA 3.38/4.0（前 10%）· 导师：尹震宇研究员" data-en="University of Chinese Academy of Sciences (UCAS) · GPA 3.38/4.0 (Top 10%) · Advisor: Prof. Zhenyu Yin">中国科学院大学 / 中科院沈阳计算技术研究所 · GPA 3.38/4.0（前 10%）· 导师：尹震宇研究员</p>
-              </div>
-              <div class="tl-item">
-                <div class="tl-time">2017.09 – 2021.06</div>
-                <div class="tl-role" data-zh="机械设计制造及其自动化 · 工学学士" data-en="B.Eng. in Mechanical Design, Manufacturing &amp; Automation">机械设计制造及其自动化 · 工学学士</div>
-                <p class="tl-org" data-zh="辽宁科技大学 · 奠定三维 CAD 几何造型、空间运动学与工程系统基础" data-en="University of Science and Technology Liaoning · Solid foundation in 3D CAD geometry &amp; kinematics">辽宁科技大学 · 奠定三维 CAD 几何造型、空间运动学与工程系统基础</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="info-panel">
-            <h3 data-zh="🏆 荣誉奖励与学术服务" data-en="🏆 Honors &amp; Academic Service">🏆 荣誉奖励与学术服务</h3>
-            <ul class="honor-list">
-              <li>
-                <span data-zh="<strong>比亚迪奖学金</strong>（中国科学院大学）" data-en="<strong>BYD Scholarship</strong> (UCAS)"><strong>比亚迪奖学金</strong>（中国科学院大学）</span>
-                <span class="honor-tag">2026</span>
-              </li>
-              <li>
-                <span data-zh="<strong>中国科学院大学校三好学生</strong>（两次获评）" data-en="<strong>UCAS Merit Student</strong> (2× Recipient)"><strong>中国科学院大学校三好学生</strong>（两次获评）</span>
-                <span class="honor-tag">2022, 2025</span>
-              </li>
-              <li>
-                <span data-zh="第十九届中国研究生数学建模竞赛 <strong>国家级二等奖</strong>" data-en="China Graduate Mathematical Modeling Contest · <strong>National 2nd Prize</strong>">第十九届中国研究生数学建模竞赛 <strong>国家级二等奖</strong></span>
-                <span class="honor-tag">National</span>
-              </li>
-              <li>
-                <span data-zh="全国大学生数学竞赛 <strong>国家级一等奖</strong>" data-en="Chinese Mathematics Competitions · <strong>National 1st Prize</strong>">全国大学生数学竞赛 <strong>国家级一等奖</strong></span>
-                <span class="honor-tag">National 1st</span>
-              </li>
-              <li>
-                <span data-zh="“TI 杯”辽宁省大学生电子设计竞赛 <strong>省级一等奖</strong>" data-en="TI Cup Provincial Electronic Design Contest · <strong>1st Prize</strong>">“TI 杯”辽宁省大学生电子设计竞赛 <strong>省级一等奖</strong></span>
-                <span class="honor-tag">Provincial 1st</span>
-              </li>
-              <li>
-                <span data-zh="<strong>国际期刊与顶会审稿人：</strong>IEEE TCSVT, Knowledge-Based Systems (KBS), ESWA, AAAI" data-en="<strong>Reviewer:</strong> IEEE TCSVT, Knowledge-Based Systems (KBS), ESWA, AAAI"><strong>国际期刊与顶会审稿人：</strong>IEEE TCSVT, Knowledge-Based Systems (KBS), ESWA, AAAI</span>
-                <span class="honor-tag">Service</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
+    <!-- Open-Source Projects -->
+    <section>
+      <h2 data-en="Open-Source Projects" data-zh="开源项目">Open-Source Projects</h2>
+      <ul class="clean-list">
+        <li>
+          <strong><a href="https://xiaoqiangshi.github.io/research-roadmaps/" target="_blank" rel="noopener">Open Research Roadmaps</a></strong>
+          (<a href="https://github.com/XiaoQiangSHI/research-roadmaps" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp;
+          <a href="https://xiaoqiangshi.github.io/research-roadmaps/roadmaps/3d-aigc/" target="_blank" rel="noopener">3D AIGC</a> &nbsp;/&nbsp;
+          <a href="https://xiaoqiangshi.github.io/research-roadmaps/roadmaps/embodied-ai/" target="_blank" rel="noopener">Embodied AI</a>) —
+          <span
+            data-en="Schema-validated interactive timelines separating paper facts from evolutionary lineage across 3D AIGC, Embodied AI (VLA/WAM), and World Models."
+            data-zh="基于结构化 Schema 与 CI 校验的交互式学术问题演进图谱，系统梳理 3D AIGC、具身智能（VLA/WAM）与世界模型的技术脉络。"
+          >Schema-validated interactive timelines separating paper facts from evolutionary lineage across 3D AIGC, Embodied AI (VLA/WAM), and World Models.</span>
+        </li>
+      </ul>
     </section>
-  </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div data-zh="© 2026 施晓强 (Xiaoqiang Shi) · 中国科学院大学 · 3D AIGC &amp; Spatial Intelligence" data-en="© 2026 Xiaoqiang Shi (施晓强) · University of Chinese Academy of Sciences">
-        © 2026 施晓强 (Xiaoqiang Shi) · 中国科学院大学 · 3D AIGC &amp; Spatial Intelligence
-      </div>
-      <div class="footer-links">
-        <a href="mailto:shixiaoqiang21@mails.ucas.ac.cn">Email</a>
-        <a href="https://github.com/XiaoQiangSHI" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://scholar.google.com/citations?user=AGBRkgcAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="https://xiaoqiangshi.github.io/research-roadmaps/" target="_blank" rel="noopener">Research Roadmaps</a>
-        <a href="https://www.cnblogs.com/sxq-blog" target="_blank" rel="noopener">Blog</a>
-      </div>
-    </div>
-  </footer>
+    <!-- Honors & Service -->
+    <section>
+      <h2 data-en="Honors &amp; Academic Service" data-zh="荣誉奖励与学术服务">Honors &amp; Academic Service</h2>
+      <ul class="clean-list">
+        <li data-en="<strong>BYD Scholarship</strong>, University of Chinese Academy of Sciences, 2026" data-zh="<strong>比亚迪奖学金</strong>，中国科学院大学，2026"><strong>BYD Scholarship</strong>, University of Chinese Academy of Sciences, 2026</li>
+        <li data-en="<strong>National First Prize</strong>, Chinese Mathematics Competitions" data-zh="全国大学生数学竞赛 <strong>国家级一等奖</strong>"><strong>National First Prize</strong>, Chinese Mathematics Competitions</li>
+        <li data-en="<strong>National Second Prize</strong>, 19th China Graduate Mathematical Contest in Modeling" data-zh="第十九届中国研究生数学建模竞赛 <strong>国家级二等奖</strong>"><strong>National Second Prize</strong>, 19th China Graduate Mathematical Contest in Modeling</li>
+        <li data-en="<strong>Merit Student</strong>, University of Chinese Academy of Sciences, 2022 &amp; 2025" data-zh="中国科学院大学 <strong>校三好学生</strong>（2022、2025）"><strong>Merit Student</strong>, University of Chinese Academy of Sciences, 2022 &amp; 2025</li>
+        <li data-en="<strong>Reviewer:</strong> <em>IEEE TCSVT</em>, <em>Knowledge-Based Systems (KBS)</em>, <em>Expert Systems with Applications (ESWA)</em>, <em>AAAI</em>" data-zh="<strong>期刊与会议审稿人：</strong><em>IEEE TCSVT</em>, <em>Knowledge-Based Systems (KBS)</em>, <em>ESWA</em>, <em>AAAI</em>"><strong>Reviewer:</strong> <em>IEEE TCSVT</em>, <em>Knowledge-Based Systems (KBS)</em>, <em>Expert Systems with Applications (ESWA)</em>, <em>AAAI</em></li>
+      </ul>
+    </section>
 
-  <!-- Fullscreen Image Lightbox -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-label="Image Preview">
-    <img id="lightbox-img" src="" alt="Expanded research figure" />
+    <footer>
+      <span>Xiaoqiang Shi · University of Chinese Academy of Sciences</span>
+      <span>Template inspired by Jon Barron's academic page</span>
+    </footer>
   </div>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-label="Figure preview">
+    <img id="lightbox-img" src="" alt="Expanded figure" />
+  </div>
 
   <script src="./script.js"></script>
 </body>
