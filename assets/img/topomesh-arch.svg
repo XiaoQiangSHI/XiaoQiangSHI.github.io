@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1120"/>
+      <stop offset="55%" stop-color="#0F1A2E"/>
+      <stop offset="100%" stop-color="#09101D"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="indigoGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="emeraldGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.08"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="540" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="540" rx="20" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Header bar -->
+  <text x="44" y="52" fill="#38BDF8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" letter-spacing="2">TOPOMESH · THREE-STAGE EXPLICIT MESH GENERATION ARCHITECTURE</text>
+  <text x="44" y="78" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">Joint Geometry, Multi-Scale Topology &amp; Equivariant Oriented Face Modeling (10k–50k Vertices)</text>
+
+  <!-- Stage 1 Encoder Card -->
+  <rect x="44" y="108" width="340" height="276" rx="16" fill="url(#cyanGlow)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="66" y="140" fill="#7DD3FC" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">STAGE 1A · DUAL-GRAPH SPARSE ENCODER</text>
+  <text x="66" y="166" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="17" font-weight="700">R1024³ → R32³ × 64 (~713M VAE)</text>
+
+  <!-- Mini mesh dual illustration -->
+  <g transform="translate(72, 186)" stroke="#38BDF8" stroke-width="1.3">
+    <polygon points="0,48 42,8 84,42 46,80" fill="#0EA5E9" fill-opacity="0.12"/>
+    <line x1="42" y1="8" x2="46" y2="80" stroke-dasharray="3 3"/>
+    <line x1="0" y1="48" x2="84" y2="42" stroke-opacity="0.5"/>
+    <circle cx="0" cy="48" r="4" fill="#38BDF8"/>
+    <circle cx="42" cy="8" r="4" fill="#38BDF8"/>
+    <circle cx="84" cy="42" r="4" fill="#38BDF8"/>
+    <circle cx="46" cy="80" r="4" fill="#38BDF8"/>
+    <circle cx="30" cy="45" r="3.5" fill="#FBBF24" stroke="none"/>
+    <circle cx="58" cy="44" r="3.5" fill="#FBBF24" stroke="none"/>
+    <path d="M30,45 L58,44" stroke="#FBBF24" stroke-width="1.6"/>
+  </g>
+  <g font-family="Inter, sans-serif" font-size="12.5" fill="#CBD5E1">
+    <text x="176" y="205">• Half-edge valence &amp; dihedral</text>
+    <text x="176" y="225">  crease encoding</text>
+    <text x="176" y="249">• Angle-weighted</text>
+    <text x="176" y="269" fill="#7DD3FC" font-family="Menlo, monospace" font-size="11.5">  FaceDualAggregation</text>
+    <text x="66" y="308">• Conv-free Transformer: 3D Morton shifted</text>
+    <text x="66" y="328">  windows (W=128) + 3D RoPE + QK-RMSNorm</text>
+    <text x="66" y="354" fill="#94A3B8">• Projected collision-voxel edge/face supervision</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M392 246 L422 246" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+  <polygon points="426,246 416,240 416,252" fill="#94A3B8"/>
+
+  <!-- Stage 2 & 3 Latent Flow Card -->
+  <rect x="434" y="108" width="332" height="276" rx="16" fill="url(#indigoGlow)" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="456" y="140" fill="#A5B4FC" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">STAGE 2 &amp; 3 · GENERATIVE LATENT FLOW</text>
+  <text x="456" y="166" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="17" font-weight="700">R32 Support + 1.30B Joint Flow</text>
+
+  <!-- Sparse voxel grid graphic -->
+  <g transform="translate(460, 184)">
+    <rect x="0" y="0" width="280" height="72" rx="10" fill="#0F172A" fill-opacity="0.7" stroke="#4F46E5" stroke-opacity="0.45"/>
+    <text x="16" y="26" fill="#C7D2FE" font-family="Menlo, monospace" font-size="12" font-weight="700">DINOv3 (512²) Cross-Attn</text>
+    <text x="16" y="48" fill="#94A3B8" font-family="Menlo, monospace" font-size="11.5">30 Layers · 1536d · Full Self-Attn + log₂(V)</text>
+  </g>
+  <g font-family="Inter, sans-serif" font-size="12.5" fill="#CBD5E1">
+    <text x="456" y="286">• Stage 2: R32 coarse support VAE (8³×8) &amp;</text>
+    <text x="456" y="306">  512-token SparseStructureFlowModel</text>
+    <text x="456" y="332">• Stage 3: 1.30B JointLatentFlowModel over</text>
+    <text x="456" y="352">  ~1,400 R32 ancestor tokens (Euler CFG)</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M774 246 L804 246" stroke="#64748B" stroke-width="2"/>
+  <polygon points="808,246 798,240 798,252" fill="#94A3B8"/>
+
+  <!-- Stage 1B Decoder Card -->
+  <rect x="816" y="108" width="340" height="276" rx="16" fill="url(#emeraldGlow)" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="838" y="140" fill="#6EE7B7" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">STAGE 1B · TOPOLOGY &amp; EQUIVARIANT FACES</text>
+  <text x="838" y="166" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="17" font-weight="700">NeighborTree + TriangleFaceHead</text>
+
+  <g font-family="Inter, sans-serif" font-size="12.5" fill="#CBD5E1">
+    <text x="838" y="200">• Scheduled Negative Occupancy Rollout</text>
+    <text x="838" y="220" fill="#94A3B8">  (15% FP pushdown → zero cascading drift)</text>
+    <text x="838" y="250">• Shared Multi-Scale</text>
+    <text x="965" y="250" fill="#6EE7B7" font-family="Menlo, monospace" font-size="11.5">NeighborTree</text>
+    <text x="838" y="270" fill="#94A3B8">  hierarchical edge pruning @ [16, 64, 256, 1024]</text>
+    <text x="838" y="300">• Degree-oriented 3-clique extraction +</text>
+    <text x="838" y="320" fill="#FDE68A" font-weight="600">  S₃-Invariant Face &amp; Odd-Equivariant Winding</text>
+    <text x="838" y="352" fill="#6EE7B7">→ Clean Manifold Triangles &amp; Sharp Creases</text>
+  </g>
+
+  <!-- Bottom Metrics Bar -->
+  <rect x="44" y="410" width="1112" height="92" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <g font-family="Inter, sans-serif">
+    <text x="84" y="448" fill="#38BDF8" font-size="24" font-weight="800">843K</text>
+    <text x="84" y="474" fill="#94A3B8" font-size="12.5">Curated &lt;50K-Vertex Meshes (Objaverse-XL / PartVerse-XL)</text>
+
+    <line x1="436" y1="428" x2="436" y2="484" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="468" y="448" fill="#A5B4FC" font-size="24" font-weight="800">1024³ ↔ 32³×64</text>
+    <text x="468" y="474" fill="#94A3B8" font-size="12.5">Unified Geometry-Topology Sparse Latent Space</text>
+
+    <line x1="812" y1="428" x2="812" y2="484" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="844" y="448" fill="#34D399" font-size="24" font-weight="800">O(V) Pruning</text>
+    <text x="844" y="474" fill="#94A3B8" font-size="12.5">Avoids O(V²) All-Pairs Enumeration with Exact Winding</text>
+  </g>
+</svg>

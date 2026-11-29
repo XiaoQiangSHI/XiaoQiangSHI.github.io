@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1280" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C18"/>
+      <stop offset="50%" stop-color="#0E1B33"/>
+      <stop offset="100%" stop-color="#091122"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="0.82" cy="0.35" r="0.45">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="0.65" cy="0.8" r="0.4">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="meshGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="340" rx="20" fill="url(#heroBg)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#meshGrid)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#orb1)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#orb2)"/>
+
+  <!-- Right-side geometric 3D wireframe icosahedron art -->
+  <g transform="translate(1035, 170)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="0" r="118" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 6"/>
+    <polygon points="0,-102 92,-44 58,84 -58,84 -92,-44" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5" fill="#0EA5E9" fill-opacity="0.06"/>
+    <polygon points="0,-54 52,-16 32,48 -32,48 -52,-16" stroke="#818CF8" stroke-opacity="0.75" stroke-width="1.6" fill="#6366F1" fill-opacity="0.10"/>
+    <g stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="1.2">
+      <line x1="0" y1="-102" x2="0" y2="-54"/>
+      <line x1="92" y1="-44" x2="52" y2="-16"/>
+      <line x1="58" y1="84" x2="32" y2="48"/>
+      <line x1="-58" y1="84" x2="-32" y2="48"/>
+      <line x1="-92" y1="-44" x2="-52" y2="-16"/>
+      <line x1="0" y1="-102" x2="52" y2="-16"/>
+      <line x1="0" y1="-102" x2="-52" y2="-16"/>
+      <line x1="92" y1="-44" x2="32" y2="48"/>
+      <line x1="-92" y1="-44" x2="-32" y2="48"/>
+      <line x1="58" y1="84" x2="-32" y2="48"/>
+      <line x1="0" y1="-54" x2="32" y2="48"/>
+      <line x1="0" y1="-54" x2="-32" y2="48"/>
+      <line x1="-52" y1="-16" x2="52" y2="-16"/>
+    </g>
+    <g fill="#38BDF8">
+      <circle cx="0" cy="-102" r="4"/><circle cx="92" cy="-44" r="4"/><circle cx="58" cy="84" r="4"/>
+      <circle cx="-58" cy="84" r="4"/><circle cx="-92" cy="-44" r="4"/>
+    </g>
+    <g fill="#C7D2FE">
+      <circle cx="0" cy="-54" r="3.5"/><circle cx="52" cy="-16" r="3.5"/><circle cx="32" cy="48" r="3.5"/>
+      <circle cx="-32" cy="48" r="3.5"/><circle cx="-52" cy="-16" r="3.5"/>
+    </g>
+  </g>
+
+  <!-- Left copy -->
+  <rect x="60" y="48" width="276" height="28" rx="14" fill="#0EA5E9" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <circle cx="78" cy="62" r="4" fill="#38BDF8"/>
+  <text x="92" y="67" fill="#7DD3FC" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">3D FOUNDATION MODELS · SPATIAL AI</text>
+
+  <text x="60" y="132" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800">Xiaoqiang Shi · 施晓强</text>
+  <text x="60" y="174" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="500">Ph.D. Candidate @ University of Chinese Academy of Sciences (UCAS)</text>
+  <text x="60" y="206" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5">Explicit 3D Mesh Generation (TopoMesh)  ·  3D Gaussian Avatars (HiFiAvatar / CANVAS / 3DGA)  ·  World Models</text>
+
+  <!-- Feature pills -->
+  <g transform="translate(60, 244)" font-family="Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <rect x="0" y="0" width="178" height="34" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="16" y="22" fill="#38BDF8">TopoMesh (~2.0B)</text>
+
+    <rect x="192" y="0" width="204" height="34" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="208" y="22" fill="#A5B4FC">HiFiAvatar · ACM MM'26</text>
+
+    <rect x="410" y="0" width="186" height="34" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="426" y="22" fill="#34D399">3DGA · PR'26 (Q1 Top)</text>
+
+    <rect x="610" y="0" width="218" height="34" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="626" y="22" fill="#FBBF24">Open Research Roadmaps</text>
+  </g>
+</svg>
