@@ -1,62 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" fill="none">
-  <rect width="660" height="340" fill="#FFFFFF"/>
-  <rect x="6" y="6" width="648" height="328" rx="8" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" fill="none">
+  <rect width="660" height="320" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="648" height="308" rx="8" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="1.5"/>
 
-  <!-- Left box: Dual-Graph Encoder -->
-  <rect x="24" y="46" width="182" height="214" rx="6" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.4"/>
-  <text x="115" y="70" text-anchor="middle" fill="#0369A1" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Dual-Graph Encoder</text>
-  <text x="115" y="88" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">R1024³ → R32³×64</text>
-
-  <g transform="translate(65, 104)" stroke="#0284C7" stroke-width="1.3">
-    <polygon points="8,44 50,6 92,40 52,78" fill="#E0F2FE"/>
-    <line x1="50" y1="6" x2="52" y2="78" stroke-dasharray="3 2"/>
+  <!-- Step 1: Source Mesh -->
+  <rect x="28" y="48" width="176" height="196" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="116" y="74" text-anchor="middle" fill="#1E293B" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">3D Mesh Encoding</text>
+  <g transform="translate(66, 96)" stroke="#0284C7" stroke-width="1.4">
+    <polygon points="8,44 50,8 92,40 52,78" fill="#E0F2FE"/>
+    <line x1="50" y1="8" x2="52" y2="78"/>
+    <line x1="8" y1="44" x2="92" y2="40" stroke-opacity="0.45" stroke-dasharray="3 2"/>
     <circle cx="8" cy="44" r="3.2" fill="#0284C7"/>
-    <circle cx="50" cy="6" r="3.2" fill="#0284C7"/>
+    <circle cx="50" cy="8" r="3.2" fill="#0284C7"/>
     <circle cx="92" cy="40" r="3.2" fill="#0284C7"/>
     <circle cx="52" cy="78" r="3.2" fill="#0284C7"/>
-    <circle cx="36" cy="42" r="3" fill="#D97706" stroke="none"/>
-    <circle cx="64" cy="41" r="3" fill="#D97706" stroke="none"/>
-    <line x1="36" y1="42" x2="64" y2="41" stroke="#D97706" stroke-width="1.5"/>
   </g>
-  <text x="115" y="206" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">FaceDualAggregation</text>
-  <text x="115" y="224" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">3D Morton Shifted-Window</text>
-  <text x="115" y="242" text-anchor="middle" fill="#64748B" font-family="Helvetica, Arial, sans-serif" font-size="10">~713M Conv-Free VAE</text>
+  <text x="116" y="204" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">Vertex Graph +</text>
+  <text x="116" y="222" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">Surface Context</text>
 
   <!-- Arrow 1 -->
-  <line x1="210" y1="153" x2="232" y2="153" stroke="#64748B" stroke-width="1.6"/>
-  <polygon points="236,153 228,148 228,158" fill="#64748B"/>
+  <line x1="210" y1="146" x2="234" y2="146" stroke="#64748B" stroke-width="1.6"/>
+  <polygon points="238,146 230,141 230,151" fill="#64748B"/>
 
-  <!-- Middle box: R32 Latent & 1.3B Flow -->
-  <rect x="240" y="46" width="180" height="214" rx="6" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1.4"/>
-  <text x="330" y="70" text-anchor="middle" fill="#4338CA" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Sparse Latent Flow</text>
-  <text x="330" y="88" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">1.30B Joint Flow</text>
-
-  <rect x="258" y="106" width="144" height="66" rx="5" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
-  <text x="330" y="132" text-anchor="middle" fill="#3730A3" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700">DINOv3 Cross-Attn</text>
-  <text x="330" y="152" text-anchor="middle" fill="#64748B" font-family="Helvetica, Arial, sans-serif" font-size="10">R32 Support + log₂(V)</text>
-
-  <text x="330" y="206" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">R32 Structure Flow</text>
-  <text x="330" y="224" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Global Self-Attention</text>
-  <text x="330" y="242" text-anchor="middle" fill="#64748B" font-family="Helvetica, Arial, sans-serif" font-size="10">843K &lt;50k-Vertex Meshes</text>
+  <!-- Step 2: Sparse Latent -->
+  <rect x="242" y="48" width="176" height="196" rx="6" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1.3"/>
+  <text x="330" y="74" text-anchor="middle" fill="#312E81" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Sparse Latent Space</text>
+  <g transform="translate(292, 98)" stroke="#4F46E5" stroke-width="1.2" fill="#E0E7FF" fill-opacity="0.6">
+    <rect x="0" y="0" width="22" height="22" rx="2"/>
+    <rect x="26" y="0" width="22" height="22" rx="2"/>
+    <rect x="52" y="26" width="22" height="22" rx="2"/>
+    <rect x="26" y="26" width="22" height="22" rx="2"/>
+    <rect x="0" y="52" width="22" height="22" rx="2"/>
+    <rect x="26" y="52" width="22" height="22" rx="2"/>
+  </g>
+  <text x="330" y="204" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">Unified Geometry &amp;</text>
+  <text x="330" y="222" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">Topology Latent Flow</text>
 
   <!-- Arrow 2 -->
-  <line x1="424" y1="153" x2="446" y2="153" stroke="#64748B" stroke-width="1.6"/>
-  <polygon points="450,153 442,148 442,158" fill="#64748B"/>
+  <line x1="424" y1="146" x2="448" y2="146" stroke="#64748B" stroke-width="1.6"/>
+  <polygon points="452,146 444,141 444,151" fill="#64748B"/>
 
-  <!-- Right box: NeighborTree + FaceHead -->
-  <rect x="454" y="46" width="182" height="214" rx="6" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
-  <text x="545" y="70" text-anchor="middle" fill="#047857" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Topology &amp; Faces</text>
-  <text x="545" y="88" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">NeighborTree + Cliques</text>
+  <!-- Step 3: Hierarchical Decoding -->
+  <rect x="456" y="48" width="176" height="196" rx="6" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.3"/>
+  <text x="544" y="74" text-anchor="middle" fill="#065F46" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Explicit Mesh Decoding</text>
+  <g transform="translate(494, 96)" stroke="#059669" stroke-width="1.3">
+    <polygon points="50,6 90,34 74,78 26,78 10,34" fill="#D1FAE5"/>
+    <line x1="50" y1="6" x2="74" y2="78"/>
+    <line x1="50" y1="6" x2="26" y2="78"/>
+    <line x1="10" y1="34" x2="90" y2="34"/>
+  </g>
+  <text x="544" y="204" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">Hierarchical Voxel &amp;</text>
+  <text x="544" y="222" text-anchor="middle" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">Neighborhood Tree</text>
 
-  <rect x="472" y="106" width="146" height="66" rx="5" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
-  <text x="545" y="132" text-anchor="middle" fill="#065F46" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700">TriangleFaceHead</text>
-  <text x="545" y="152" text-anchor="middle" fill="#64748B" font-family="Helvetica, Arial, sans-serif" font-size="10">S₃-Inv. &amp; Odd-Equiv.</text>
-
-  <text x="545" y="206" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Negative Occ. Rollout</text>
-  <text x="545" y="224" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">[16, 64, 256, 1024] Tree</text>
-  <text x="545" y="242" text-anchor="middle" fill="#047857" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700">Manifold Oriented Mesh</text>
-
-  <!-- Bottom caption bar -->
-  <text x="330" y="298" text-anchor="middle" fill="#1E293B" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">TopoMesh: Explicit Joint Geometry, Topology &amp; Oriented Face Generation</text>
-  <text x="330" y="317" text-anchor="middle" fill="#64748B" font-family="Helvetica, Arial, sans-serif" font-size="11">Unified Sparse Latent Space · Hierarchical Edge Pruning · Globally Consistent Winding</text>
+  <text x="330" y="284" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">TopoMesh: Joint Geometry &amp; Topology 3D Mesh Generation</text>
 </svg>
